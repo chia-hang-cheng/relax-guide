@@ -624,7 +624,11 @@ function watchNav() {
         links.forEach(a => {
           const on = a.getAttribute('href') === id;
           a.classList.toggle('is-active', on);
-          if (on) a.scrollIntoView({block: 'nearest', inline: 'center', behavior: 'smooth'});
+          // 只橫向捲動段落列本身；用 scrollIntoView 會連帶捲動整頁，跟使用者的滾輪打架而回彈
+          if (on) {
+            const nav = a.parentElement;
+            nav.scrollTo({left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth'});
+          }
         });
       }
     });
