@@ -15,6 +15,8 @@ const VIDEOS = {
   sXl83fd6D1M: {ch: '羅伯特物理治療', shape: 'wide'},
   '33blh3wWvlU': {ch: 'Purusa璞實生活', shape: 'wide'},
   yLQjt5IWHJ4: {ch: '女子漾', shape: 'tall'},
+  '2j8h0IndkZU': {ch: 'GYMEFIT', shape: 'wide'},
+  pbo1SGOHSio: {ch: '火金姑的旅程（花蓮慈濟物理治療師簡婕）', shape: 'wide'},
 };
 const VIDEO_TITLES = {
   K3PI3qyF6ns: '自我按摩四個基本放鬆動作 - 滾筒與按摩球',
@@ -28,6 +30,8 @@ const VIDEO_TITLES = {
   sXl83fd6D1M: '只要3分鐘！滾筒放鬆下半身－大腿和小腿',
   '33blh3wWvlU': '大腿後側按摩 上班久坐足請使用',
   yLQjt5IWHJ4: '教你用按摩球放鬆足底筋膜',
+  '2j8h0IndkZU': '【肌筋膜放鬆】枕下肌群放鬆',
+  pbo1SGOHSio: '胸椎自我鬆動術 打開胸口、擴張呼吸空間',
 };
 
 /* ---------- 部位 ---------- */
@@ -38,9 +42,25 @@ const GROUPS = [
   {id: 'leg', name: '腿與腳'},
 ];
 const PLACE = {seat: '座位上', wall: '靠牆', floor: '地板'};
-const TOOL = {ball: '按摩球', roller: '短滾筒'};
+const TOOL = {ball: '按摩球', peanut: '雙球', roller: '短滾筒'};
 
 const PARTS = [
+  {
+    id: 'suboccipital', group: 'neck', name: '後腦勺下緣', muscle: '枕下肌群',
+    when: '盯螢幕、低頭滑手機久了，後腦勺和脖子交界緊，頭也跟著脹',
+    tools: ['peanut'], place: ['floor'], time: '1–2 分鐘',
+    versions: [{
+      steps: [
+        '仰躺、膝蓋彎起，雙球橫放在後腦勺下緣：頭骨和脖子交界的凹處，兩顆球左右各一顆。',
+        '讓頭的重量自然放在球上，肩膀放鬆、正常呼吸。',
+        '下巴慢慢往下點頭、再回來，動作很小，做 10 次。',
+        '頭慢慢往左、往右轉一點點，做 10 次。',
+      ],
+    }],
+    tip: '第一次先停 30 秒就好，習慣了再慢慢加長。',
+    avoid: '球要卡在頭骨下緣，不要往下滑到脖子中段。頭暈、眼花或手麻就停。',
+    videos: [{id: '2j8h0IndkZU'}],
+  },
   {
     id: 'neck', group: 'neck', name: '肩頸', muscle: '上斜方肌',
     when: '肩膀硬得像扛了東西、常常不自覺聳肩、打一整天電腦',
@@ -97,24 +117,34 @@ const PARTS = [
   {
     id: 'tspine', group: 'neck', name: '上背', muscle: '胸椎周圍',
     when: '駝背、上背僵硬，坐一整天想挺直卻挺不起來',
-    tools: ['roller'], place: ['floor'], time: '2 分鐘',
+    tools: ['roller', 'peanut'], place: ['floor'], time: '2–3 分鐘',
     versions: [{
-      title: '滾動',
+      title: '滾筒版：滾動',
       steps: [
         '坐在地上、膝蓋彎起，滾筒橫放在背後，位置對準肩胛骨下緣。',
         '雙手扶著後腦勺，手肘往前收、下巴微收。',
         '屁股抬起來，用腳推地，讓滾筒在肩胛骨下緣到肩膀上緣之間來回滾 8 到 10 次。',
       ],
     }, {
-      title: '伸展',
+      title: '滾筒版：伸展',
       steps: [
         '屁股放回地上，以滾筒當支點，上背慢慢往後仰、再回來，做 5 次。',
         '把滾筒往上移一點（大約一個拳頭），再做一輪。',
       ],
+    }, {
+      title: '雙球版',
+      steps: [
+        '仰躺、膝蓋彎起，雙球橫放在上背，讓脊椎卡在兩顆球中間，先從肩胛骨下緣開始。',
+        '雙手抱胸，頭和上半身慢慢微微捲起、再躺回去，做 3 到 5 次。',
+        '屁股抬起一點，身體往下挪，讓球往上移一節（大約 2 到 3 公分），再做一次。一路做到肩膀上緣。',
+      ],
     }],
-    tip: '滾筒的凸起壓在背上如果太刺激，背後墊一條毛巾。',
+    tip: '滾筒是整片一起鬆，雙球是一節一節處理，可以先滾筒再雙球。滾筒的凸起太刺激就墊一條毛巾；雙球躺著不舒服，也可以背靠牆站著做。',
     avoid: '只滾上背。滾筒不要往下滾到腰（最下面一根肋骨以下），往後仰的時候也不要讓腰拱起來。',
-    videos: [{id: '4fZ1maVD5FU', start: 55}],
+    videos: [
+      {id: '4fZ1maVD5FU', start: 55, label: '滾筒版'},
+      {id: 'pbo1SGOHSio', start: 45, label: '雙球版'},
+    ],
   },
   {
     id: 'lats', group: 'neck', name: '腋下後側', muscle: '背闊肌',
@@ -170,14 +200,23 @@ const PARTS = [
         '慢慢小範圍滾動。換成滾筒也可以，坐在滾筒上做一樣的動作。',
       ],
     }],
+    tip: '兩顆球一邊放一顆，左右可以同時做，時間省一半。',
     avoid: '避開坐骨（坐下時壓到的那塊硬骨頭）和尾椎。如果有麻、刺痛往腳的方向傳，馬上把球移開。',
     videos: [{id: 'QaeqkqLandg'}],
   },
   {
     id: 'waist', group: 'hip', name: '腰側', muscle: '腰方肌',
     when: '腰的兩側痠，久站或久坐後腰很緊',
-    tools: ['ball'], place: ['wall'], time: '每側 1 分鐘',
+    tools: ['ball', 'peanut'], place: ['wall'], time: '1–2 分鐘',
     versions: [{
+      title: '雙球版（兩側一起）',
+      steps: [
+        '雙球橫放在腰後，脊椎卡在兩顆球中間，背靠牆站。',
+        '身體輕輕靠上去，膝蓋微彎再伸直，讓球在最下面一根肋骨到骨盆上緣之間小範圍上下滾。',
+        '找到痠點就停住，深呼吸 5 次。',
+      ],
+    }, {
+      title: '單球版（一次一側）',
       steps: [
         '背對牆站，球放在腰的側後方：最下面一根肋骨和骨盆上緣之間，離脊椎大約一個手掌寬的肌肉上。',
         '身體輕輕靠上去，膝蓋微彎再伸直，讓球小範圍上下滾。',
@@ -185,7 +224,7 @@ const PARTS = [
       ],
     }],
     tip: '腰比較敏感，力道從輕的開始。很多腰痠其實是臀部和大腿後側太緊，建議先做那兩個部位。',
-    avoid: '不要壓脊椎正中間，也不要躺在滾筒上滾腰。腰痛同時腳麻、腳沒力，請先看醫生。',
+    avoid: '不要壓脊椎正中間。腰靠牆做就好，不要躺在球或滾筒上壓腰。腰痛同時腳麻、腳沒力，請先看醫生。',
     videos: [],
   },
   {
@@ -264,7 +303,7 @@ const PARTS = [
   {
     id: 'foot', group: 'leg', name: '腳底', muscle: '足底筋膜',
     when: '久站、走很多路，或早上下床第一步腳底緊',
-    tools: ['ball'], place: ['seat'], time: '每腳 1–2 分鐘',
+    tools: ['ball'], place: ['seat'], time: '1–2 分鐘',
     versions: [{
       steps: [
         '脫鞋（穿襪子也可以），坐著把球踩在腳底下。',
@@ -273,25 +312,24 @@ const PARTS = [
         '想要力道大一點，可以站起來扶著桌子踩，但不要整個人的重量都壓上去。',
       ],
     }],
-    tip: '有顆粒的這顆球很適合腳底，在辦公桌下就能做。',
+    tip: '有兩顆球，兩隻腳可以一起踩，在辦公桌下就能做。有顆粒的球很適合腳底。',
     avoid: '腳底有傷口或剛扭到腳，先不要做。',
     videos: [{id: 'yLQjt5IWHJ4'}],
   },
 ];
 
 /* ---------- 組合菜單 ---------- */
-// side：L／R 會在標題後加「左邊／右邊」
+// side：L／R／B 會在標題後加「左邊／右邊／雙腳一起」
 const ROUTINES = [
   {
     id: 'desk', name: '座位上 4 分鐘', place: 'seat',
-    desc: '不用起身、不用換衣服，球放在桌上或腳下就能做。',
+    desc: '不用起身、不用換衣服，球放在腳下或桌上就能做。',
     steps: [
-      {part: 'foot', side: 'L', sec: 45, cue: '從腳跟滾到腳趾根部，足弓多停一下'},
-      {part: 'foot', side: 'R', sec: 45, cue: '換腳，找到痠點就停住、腳趾抓放'},
+      {part: 'foot', side: 'B', sec: 60, cue: '一腳踩一顆，從腳跟滾到腳趾根部，找到痠點就停住、腳趾抓放'},
       {part: 'forearm', side: 'L', sec: 45, cue: '前臂壓在球上，另一隻手往下壓、慢慢滾'},
       {part: 'forearm', side: 'R', sec: 45, cue: '換手，停在痠點時手腕上下彎'},
-      {part: 'hamstring', side: 'L', sec: 30, cue: '球墊在大腿下，膝蓋慢慢伸直、彎回來'},
-      {part: 'hamstring', side: 'R', sec: 30, cue: '換腳，一樣伸直、彎回來'},
+      {part: 'hamstring', side: 'L', sec: 45, cue: '球墊在大腿下，膝蓋慢慢伸直、彎回來'},
+      {part: 'hamstring', side: 'R', sec: 45, cue: '換腳，一樣伸直、彎回來'},
     ],
   },
   {
@@ -304,6 +342,16 @@ const ROUTINES = [
       {part: 'rhomboid', side: 'R', sec: 60, cue: '換邊，停在痠點時手臂往前舉高再放下'},
       {part: 'chest', side: 'L', sec: 45, cue: '面對牆，球在鎖骨下方靠腋下，小範圍移動'},
       {part: 'chest', side: 'R', sec: 45, cue: '換邊，停住時手臂貼牆往上滑'},
+    ],
+  },
+  {
+    id: 'phone', name: '低頭族 4 分鐘', place: 'floor',
+    desc: '盯螢幕、滑手機一整天，從後腦勺一路鬆到上背。要先把兩顆球綁成雙球。',
+    steps: [
+      {part: 'suboccipital', sec: 60, cue: '雙球在後腦勺下緣，小幅度點頭、轉頭'},
+      {part: 'tspine', sec: 90, cue: '雙球夾著脊椎，上半身微捲再躺回，每次往上移一節'},
+      {part: 'lats', side: 'L', sec: 45, cue: '側躺，滾筒在腋下後方，小幅度上下滾'},
+      {part: 'lats', side: 'R', sec: 45, cue: '換邊，身體往前、往後轉找最緊的角度'},
     ],
   },
   {
@@ -406,13 +454,13 @@ function renderRoutines() {
     const merged = [];
     r.steps.forEach(s => {
       const last = merged[merged.length - 1];
-      if (last && last.part === s.part) { last.sec += s.sec; last.sides++; } else merged.push({part: s.part, sec: s.sec, sides: 1});
+      if (last && last.part === s.part) { last.sec += s.sec; last.sides++; } else merged.push({part: s.part, sec: s.sec, sides: 1, both: s.side === 'B'});
     });
     return `
     <div class="routine">
       <div class="routine-head"><h3>${r.name}</h3><span class="tag tag-${r.place}">${PLACE[r.place]}</span></div>
       <p>${r.desc}</p>
-      <ol>${merged.map(m => `<li><a href="#p-${m.part}" data-open="${m.part}">${partById[m.part].name}</a><span class="sec">${m.sides > 1 ? '左右各 ' + (m.sec / m.sides) : m.sec} 秒</span></li>`).join('')}</ol>
+      <ol>${merged.map(m => `<li><a href="#p-${m.part}" data-open="${m.part}">${partById[m.part].name}</a><span class="sec">${m.sides > 1 ? '左右各 ' + (m.sec / m.sides) : (m.both ? '雙腳一起 ' : '') + m.sec} 秒</span></li>`).join('')}</ol>
       <button class="btn btn-main" data-routine="${r.id}">開始（約 ${Math.round(total / 60)} 分鐘）</button>
     </div>`;
   }).join('');
@@ -459,7 +507,7 @@ function buildQueue(r) {
   const q = [];
   r.steps.forEach((s, idx) => {
     const part = partById[s.part];
-    const sideTxt = s.side === 'L' ? '左邊' : s.side === 'R' ? '右邊' : '';
+    const sideTxt = s.side === 'L' ? '左邊' : s.side === 'R' ? '右邊' : s.side === 'B' ? '雙腳一起' : '';
     const title = `${part.name}${sideTxt ? '・' + sideTxt : ''}`;
     q.push({kind: 'prep', sec: PREP, title, cue: idx === 0 ? '準備好工具，就位' : '換位置', step: idx});
     q.push({kind: 'go', sec: s.sec, title, cue: s.cue, step: idx});
