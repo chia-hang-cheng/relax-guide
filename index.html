@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2f5d50">
+<title>鬆一下｜按摩球與短滾筒使用指南</title>
+<meta name="description" content="一顆按摩球加一支短滾筒，從肩頸到腳底的放鬆方法。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <p class="hero-eyebrow">2026 聖誕快樂</p>
+  <h1>鬆一下</h1>
+  <p class="hero-sub">一顆按摩球＋一支短滾筒的使用說明書</p>
+  <p class="hero-note">辛苦一整年，哪裡緊就點哪裡。每個部位都有步驟和影片示範，照著做就好。</p>
+  <div class="hero-jump">
+    <a href="#parts" class="btn btn-light">直接找部位</a>
+    <a href="#routines" class="btn btn-ghost">跟著計時做</a>
+  </div>
+</header>
+
+<nav class="topnav" aria-label="段落">
+  <a href="#basics">開始前</a>
+  <a href="#g-neck">肩頸上背</a>
+  <a href="#g-arm">手</a>
+  <a href="#g-hip">腰臀</a>
+  <a href="#g-leg">腿腳</a>
+  <a href="#routines">組合菜單</a>
+  <a href="#safety">注意事項</a>
+  <a href="#faq">常見問題</a>
+</nav>
+
+<main>
+
+<section id="tools" class="section">
+  <h2>這兩個怎麼分工</h2>
+  <div class="tool-grid">
+    <div class="tool tool-ball">
+      <span class="pill pill-ball">按摩球</span>
+      <p class="tool-lead">壓一個點，壓得深</p>
+      <p>範圍小、力道集中。適合肩胛骨旁、胸前、臀部、腳底、前臂。可以靠牆、坐著、踩著用，不一定要躺地板。</p>
+    </div>
+    <div class="tool tool-roller">
+      <span class="pill pill-roller">短滾筒</span>
+      <p class="tool-lead">壓一整片，比較均勻</p>
+      <p>適合大腿、小腿、上背。短的好處是可以拿在手上滾、放桌上滾前臂、墊在椅子上壓大腿。表面的凸起壓得比較深，覺得太刺激就隔一層褲子或毛巾。</p>
+    </div>
+  </div>
+</section>
+
+<section id="basics" class="section">
+  <h2>開始前，記住三件事</h2>
+
+  <div class="rule">
+    <div class="rule-num">1</div>
+    <div class="rule-body">
+      <h3>力道：痠但舒服就好</h3>
+      <p>用 0 到 10 分想像痛的程度，停在 4 到 6 分。不是越痛越有效，太痛肌肉反而會縮緊。</p>
+      <div class="scale" aria-label="力道量表">
+        <div class="scale-bar">
+          <span class="seg s-low"></span><span class="seg s-ok"></span><span class="seg s-high"></span>
+        </div>
+        <div class="scale-labels">
+          <div><b>0–3</b>沒什麼感覺<br>可以多壓一點</div>
+          <div class="ok"><b>4–6</b>痠、有點痛<br>還能正常呼吸</div>
+          <div><b>7–10</b>會憋氣、縮起來<br>太大力了</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-num">2</div>
+    <div class="rule-body">
+      <h3>速度：很慢很慢</h3>
+      <p>大約 1 秒移動 2 到 3 公分。滾太快像在刷地板，肌肉來不及放鬆。</p>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div class="rule-num">3</div>
+    <div class="rule-body">
+      <h3>時間：一個部位 1 到 2 分鐘</h3>
+      <p>找到最痠的點，停住 20 到 30 秒（大概深呼吸 5 次）。同一個點不要一直壓超過 2 分鐘。</p>
+    </div>
+  </div>
+
+  <h3 class="sub">三個步驟：滾 → 停 → 動</h3>
+  <ol class="flow">
+    <li><b>滾</b>在那一片肌肉上慢慢滾，找出哪裡特別痠。</li>
+    <li><b>停</b>停在痠點上，吐氣時讓身體往下沉一點。</li>
+    <li><b>動</b>還壓著的時候，讓附近的關節慢慢動一動（例如壓小腿時勾腳尖）。每個部位的「加強做法」就是這一步。</li>
+  </ol>
+  <div class="video-slot" data-vid="K3PI3qyF6ns" data-credit="Purusa璞實生活" data-label="四種基本手法示範（52 秒）"></div>
+</section>
+
+<section id="parts" class="section">
+  <h2>哪裡緊？</h2>
+  <p class="muted">先選你現在在哪裡，再點想放鬆的部位。</p>
+  <div class="filter" role="group" aria-label="我現在在">
+    <button class="chip is-on" data-place="all">全部</button>
+    <button class="chip" data-place="seat">在座位上</button>
+    <button class="chip" data-place="wall">有一面牆</button>
+    <button class="chip" data-place="floor">有地板可以躺</button>
+  </div>
+  <div id="part-index" class="part-index"></div>
+  <div id="cards"></div>
+</section>
+
+<section id="routines" class="section">
+  <h2>組合菜單</h2>
+  <p class="muted">不知道從哪開始，就挑一組。按「開始」會自動計時、提示換邊，手機放旁邊照著做就好。</p>
+  <div id="routine-list" class="routine-list"></div>
+
+  <div class="routine routine-video">
+    <div class="routine-head">
+      <h3>睡前 12 分鐘：跟著影片滾</h3>
+      <span class="tag tag-floor">地板</span>
+    </div>
+    <p>物理治療師帶著做一整套，從上背、腋下、臀部到大腿、小腿。影片裡是長滾筒，短滾筒一樣可以做，一次滾一邊就好。</p>
+    <div class="video-slot" data-vid="IvWANqE72vU" data-credit="啾c物理治療師" data-label="睡前滾筒放鬆（11 分 53 秒）"></div>
+  </div>
+</section>
+
+<section id="safety" class="section">
+  <h2>注意事項</h2>
+  <div class="warn-grid">
+    <div class="warn">
+      <h3>這些地方不要壓</h3>
+      <ul>
+        <li>脊椎正中間的骨頭</li>
+        <li>脖子的側面和前面</li>
+        <li>腋窩正中間、鼠蹊部</li>
+        <li>膝蓋正後方的凹窩</li>
+        <li>骨頭凸出來的地方、關節上</li>
+      </ul>
+    </div>
+    <div class="warn">
+      <h3>出現這些感覺，馬上移開</h3>
+      <ul>
+        <li>麻、刺痛、像被電到</li>
+        <li>痛感往手或腳的方向傳下去</li>
+        <li>痛到會憋氣、身體縮起來</li>
+      </ul>
+    </div>
+    <div class="warn warn-strong">
+      <h3>這些情況先問醫生再用</h3>
+      <ul>
+        <li>剛扭傷、拉傷，或那裡又紅又腫又熱</li>
+        <li>靜脈曲張、曾經有血栓</li>
+        <li>骨質疏鬆</li>
+        <li>懷孕中</li>
+        <li>正在吃抗凝血藥物（容易瘀青）</li>
+        <li>皮膚有傷口</li>
+      </ul>
+    </div>
+  </div>
+  <p class="muted small">這份指南是日常放鬆用，不能取代醫療。痠痛超過兩週沒有改善，或伴隨麻、無力，請看醫生或物理治療師。</p>
+</section>
+
+<section id="faq" class="section">
+  <h2>常見問題</h2>
+  <details class="faq">
+    <summary>滾完隔天會痠，正常嗎？</summary>
+    <p>輕微痠，像運動完的感覺是正常的。如果瘀青、或是越來越痛，就是太大力了，下次力道減半，那個部位休息一兩天。</p>
+  </details>
+  <details class="faq">
+    <summary>多久做一次？</summary>
+    <p>每天都可以，一次 5 到 10 分鐘就夠。比起偶爾滾很久，每天滾一點更有用。</p>
+  </details>
+  <details class="faq">
+    <summary>什麼時候做最好？</summary>
+    <p>洗完澡、身體暖的時候最舒服。運動前可以每個部位快速滾 30 秒當暖身；運動後或睡前就慢慢滾、多停一下。</p>
+  </details>
+  <details class="faq">
+    <summary>滾完要伸展嗎？</summary>
+    <p>建議要。滾完那塊肌肉比較鬆，這時候順便拉一拉，活動範圍會比較好。</p>
+  </details>
+  <details class="faq">
+    <summary>怎麼清潔？</summary>
+    <p>用濕布沾一點中性清潔劑擦一擦，再用乾布擦乾、放陰涼處。不要曬太陽、不要放在車裡，高溫會讓材質變形。</p>
+  </details>
+</section>
+
+<section id="credits" class="section credits">
+  <h2>影片來源</h2>
+  <p class="muted small">影片都由原頻道上傳到 YouTube，這裡只是嵌入播放。想看更多可以點頻道名稱去訂閱。</p>
+  <ul id="credit-list"></ul>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>祝大家聖誕快樂，明年也一起鬆一下</p>
+</footer>
+
+<!-- 計時播放器 -->
+<div id="player" class="player" hidden>
+  <div class="player-card" role="dialog" aria-modal="true" aria-labelledby="pl-title">
+    <div class="player-top">
+      <span id="pl-routine" class="player-routine"></span>
+      <button id="pl-close" class="icon-btn" aria-label="關閉">✕</button>
+    </div>
+    <p id="pl-phase" class="player-phase"></p>
+    <h3 id="pl-title" class="player-title"></h3>
+    <div class="ring-wrap">
+      <svg viewBox="0 0 120 120" class="ring" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" class="ring-bg"/>
+        <circle cx="60" cy="60" r="52" class="ring-fg" id="pl-ring"/>
+      </svg>
+      <div id="pl-time" class="ring-time">0</div>
+    </div>
+    <p id="pl-cue" class="player-cue"></p>
+    <p id="pl-next" class="player-next"></p>
+    <div class="player-steps" id="pl-dots"></div>
+    <div class="player-ctrl">
+      <button id="pl-prev" class="btn btn-soft">上一步</button>
+      <button id="pl-toggle" class="btn btn-main">暫停</button>
+      <button id="pl-skip" class="btn btn-soft">下一步</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
